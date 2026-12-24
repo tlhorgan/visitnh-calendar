@@ -4,34 +4,10 @@ PRODID:-//Visit NH Events Calendar//EN
 X-WR-CALNAME:Visit NH Events
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:Sea Glass Christmas Tree Workshop
-DTSTART:20261223T180000
-DTEND:20261223T200000
-DTSTAMP:20261223T172519Z
-UID:763143d0442dc16592277a8c@visitnh-calendar
-DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/h
- ttps-www-averillhousevineyard-com-event-sea-glass
-LOCATION:21 Averill Rd\, Brookline\, NH\, USA\, Brookline\, NH
-URL:https://www.visitnh.gov/things-to-do/events-calendar/https-www-averill
- housevineyard-com-event-sea-glass
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Warren Wolf's Christmas Vibes
-DTSTART:20261223T193000
-DTEND:20261223T203000
-DTSTAMP:20261223T172519Z
-UID:e1b9be9b65bd1dd7929c5231@visitnh-calendar
-DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/w
- arren-wolf-s-christmas-vibes
-LOCATION:135 Congress Street\, Portsmouth\, NH
-URL:https://www.visitnh.gov/things-to-do/events-calendar/warren-wolf-s-chr
- istmas-vibes
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Alpine Advent Holiday Market\, Waterville Valley
 DTSTART:20261224T120000
 DTEND:20261224T160000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:727c37ec022c7ecbd2fd9aac@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/a
  lpine-advent-holiday-market-waterville-valley-f8f02b5447115b642d28b6d3cc9f
@@ -44,7 +20,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas Eve Candlelight Service
 DTSTART:20261224T180000
 DTEND:20261212T190000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:6eb4fa324ba2dc4951b974db@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/c
  hristmas-eve-candlelight-service
@@ -56,7 +32,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas Eve Service
 DTSTART:20261224T180000
 DTEND:20261224T190000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:4df0ad258579071c03c3c4f9@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/c
  hristmas-eve-service
@@ -68,7 +44,7 @@ BEGIN:VEVENT
 SUMMARY:Encore of the Lights – Horse-Drawn Holiday Lights Ride
 DTSTART:20261225T150000
 DTEND:20261230T200000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:d3f6b23aa0317c57b8944876@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/e
  ncore-of-the-lights-horse-drawn-holiday-lights-ride
@@ -80,7 +56,7 @@ BEGIN:VEVENT
 SUMMARY:Alpine Advent Holiday Market\, Waterville Valley
 DTSTART:20261226T130000
 DTEND:20261227T170000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:692247b50cf8c4924c305b6f@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/a
  lpine-advent-holiday-market-waterville-valley-d9513f55bff00e11538fdd20b8c9
@@ -93,7 +69,7 @@ BEGIN:VEVENT
 SUMMARY:Après with The Family Van
 DTSTART:20261226T160000
 DTEND:20261226T190000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:f02cbca521ce0c084aa23870@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/a
  pres-with-the-family-van
@@ -105,7 +81,7 @@ BEGIN:VEVENT
 SUMMARY:Cranapalooza
 DTSTART:20261226T143000
 DTEND:20270306T163000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:14f9149accee53cc587ac540@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/c
  ranapalooza
@@ -116,7 +92,7 @@ BEGIN:VEVENT
 SUMMARY:Après with Joe Winslow
 DTSTART:20261227T160000
 DTEND:20261227T190000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:6a19729ca633dab5e4647902@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/a
  pres-with-joe-winslow
@@ -128,7 +104,7 @@ BEGIN:VEVENT
 SUMMARY:Après with Arthur James
 DTSTART:20261228T160000
 DTEND:20261228T190000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:55945486a65e66d3ca116fda@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/a
  pres-with-arthur-james
@@ -140,7 +116,7 @@ BEGIN:VEVENT
 SUMMARY:Local Artist Series: Wake Up Mama
 DTSTART:20261228T193000
 DTEND:20261228T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:6aabd22f653e6eb72ae8860c@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/l
  ocal-artist-series-wake-up-mama
@@ -152,7 +128,7 @@ BEGIN:VEVENT
 SUMMARY:Après with Dan Parkhurst & John O'Neill
 DTSTART:20261229T160000
 DTEND:20261229T190000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:17af4bb85d542cb04e607a5f@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/a
  pres-with-dan-parkhurst-john-o-neill
@@ -164,7 +140,7 @@ BEGIN:VEVENT
 SUMMARY:Kids Nature Exploration: Evergreens
 DTSTART:20261229T100000
 DTEND:20261229T120000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:9cf412264c0a72d45e3fe49d@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/k
  ids-nature-exploration-evergreens
@@ -176,7 +152,7 @@ BEGIN:VEVENT
 SUMMARY:The Magic of Owls
 DTSTART:20261229T130000
 DTEND:20261229T140000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:0ba87e65dc3843e477b46957@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/t
  he-magic-of-owls
@@ -187,7 +163,7 @@ BEGIN:VEVENT
 SUMMARY:Après with Steven Flaherty
 DTSTART:20261230T160000
 DTEND:20261230T190000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:8c22b1138a14e86a9b7a6f05@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/a
  pres-with-steven-flaherty
@@ -199,7 +175,7 @@ BEGIN:VEVENT
 SUMMARY:Après with Kyle Poirier
 DTSTART:20261231T160000
 DTEND:20261231T190000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:a113a8995d5de24bb4465de7@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/a
  pres-with-kyle-poirier
@@ -211,7 +187,7 @@ BEGIN:VEVENT
 SUMMARY:Glow Into the New Year at RiverWalk Resort
 DTSTART:20261231T190000
 DTEND:20270101T001500
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:8af4d0ee84c491caed72f4e1@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/g
  low-into-the-new-year-at-riverwalk-resort
@@ -223,7 +199,7 @@ BEGIN:VEVENT
 SUMMARY:Jimmy's NYE Party 2026 with BT ALC BIG BAND
 DTSTART:20261231T190000
 DTEND:20261231T200000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:0087c0f816ad0b2e23782d6c@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/j
  immy-s-nye-party-2026-with-bt-alc-big-band
@@ -235,7 +211,7 @@ BEGIN:VEVENT
 SUMMARY:NYE Fireworks Show
 DTSTART:20261231T190000
 DTEND:20261231T200000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:04f95365f1a79e074fe6ba1b@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/n
  ye-fireworks-show
@@ -247,7 +223,7 @@ BEGIN:VEVENT
 SUMMARY:New Year's Eve Glow Party
 DTSTART:20261231T160000
 DTEND:20261231T190000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:cae75a89fc17a557c38251dc@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/n
  ew-year-s-eve-glow-party
@@ -260,7 +236,7 @@ SUMMARY:New Year's Eve Ride – Horse-Drawn Holiday Lights at Charmingfare
   Farm
 DTSTART:20261231T160000
 DTEND:20261231T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:a0ccea634bbd2c109a5a547d@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/n
  ew-year-s-eve-ride-horse-drawn-holiday-lights-at-charmingfare-farm
@@ -272,7 +248,7 @@ BEGIN:VEVENT
 SUMMARY:New Year's Eve at Dave & Buster's - Manchester NH
 DTSTART:20261231T110000
 DTEND:20261231T190000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:8b46d0d8d1b99dc13c0fdb2b@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/n
  ew-year-s-eve-at-dave-buster-s-manchester-nh
@@ -285,7 +261,7 @@ SUMMARY:New Year’s Eve 2027 Celebration with 5-Course Dinner & Wine Pair
  ings
 DTSTART:20261231T180000
 DTEND:20270101T210000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:bc0f1c800f5a77e5349c675c@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/n
  ew-year-s-eve-2027-celebration-with-5-course-dinner-wine-pairings
@@ -297,7 +273,7 @@ BEGIN:VEVENT
 SUMMARY:Settlers Green: Noon Year's Eve
 DTSTART:20261231T103000
 DTEND:20261231T123000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:bedd6728eb89b5fb32a45e96@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/s
  ettlers-green-noon-year-s-eve
@@ -309,7 +285,7 @@ BEGIN:VEVENT
 SUMMARY:The Rat Pack Tribute
 DTSTART:20261231T150000
 DTEND:20261231T160000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:e61b27fcabbef102c9e47f2a@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/t
  he-rat-pack-tribute
@@ -321,7 +297,7 @@ BEGIN:VEVENT
 SUMMARY:Après with The Family Van
 DTSTART:20270101T160000
 DTEND:20270101T190000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:c45bae44349cd2f5cede0bed@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/a
  pres-with-the-family-van-c9049d47e15861f2f92c25a41bb053e0
@@ -333,7 +309,7 @@ BEGIN:VEVENT
 SUMMARY:Team Jigsaw Puzzle Fun at Pope Memorial Library
 DTSTART:20270102T130000
 DTEND:20270102T150000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:1a98e9868acc40b9fe1cca63@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/t
  eam-jigsaw-puzzle-fun-at-pope-memorial-library
@@ -346,7 +322,7 @@ BEGIN:VEVENT
 SUMMARY:Uphill Series
 DTSTART:20270103T080000
 DTEND:20270103T120000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:42a59e5d485e30141d9c14e9@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/u
  phill-series
@@ -357,7 +333,7 @@ BEGIN:VEVENT
 SUMMARY:Local Artist Series: Crab Shack Band
 DTSTART:20270104T190000
 DTEND:20270104T200000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:d02e59568ecf1812aef0968d@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/l
  ocal-artist-series-crab-shack-band
@@ -369,7 +345,7 @@ BEGIN:VEVENT
 SUMMARY:Extreme Exploration: Living and Working in Antarctica
 DTSTART:20270105T180000
 DTEND:20270105T190000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:4d8732e62bcda1cc3c77ebb4@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/e
  xtreme-exploration-living-and-working-in-antarctica
@@ -381,7 +357,7 @@ BEGIN:VEVENT
 SUMMARY:Sound Bath with Marci Starr
 DTSTART:20270105T110000
 DTEND:20270302T120000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:1dd91fa2543c85198c408bb1@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/s
  ound-bath-with-marci-starr-a3554b41b77c00ad55d3d760bff2e377
@@ -393,7 +369,7 @@ BEGIN:VEVENT
 SUMMARY:Après with Mitch Alden
 DTSTART:20270106T153000
 DTEND:20270106T183000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:052340b88208dcc6eca8d695@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/a
  pres-with-mitch-alden
@@ -405,7 +381,7 @@ BEGIN:VEVENT
 SUMMARY:Plymouth Square Dance
 DTSTART:20270107T193000
 DTEND:20270107T220000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:5026e96c82ede7735143b8f5@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/p
  lymouth-square-dance-9a134d34ef51c64b3a1e50de67f8744c
@@ -417,7 +393,7 @@ BEGIN:VEVENT
 SUMMARY:"Asian Art at Dartmouth" Exhibition Opening
 DTSTART:20270108T170000
 DTEND:20270108T183000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:6f9d9b8b510e50016bf67a67@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/a
  sian-art-at-dartmouth-exhibition-opening
@@ -429,7 +405,7 @@ BEGIN:VEVENT
 SUMMARY:A Band of Brothers
 DTSTART:20270109T193000
 DTEND:20270109T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:7dbeb40f7bfb21d9984efb0f@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/a
  -band-of-brothers
@@ -441,7 +417,7 @@ BEGIN:VEVENT
 SUMMARY:Community Practice Race: 2027 U.S. Snowshoe Nationals
 DTSTART:20270109T090000
 DTEND:20270109T110000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:aaa82a2aaf0fcdedcf117607@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/c
  ommunity-practice-race-2027-u-s-snowshoe-nationals
@@ -454,7 +430,7 @@ BEGIN:VEVENT
 SUMMARY:Introduction to Drop Spinning
 DTSTART:20270109T100000
 DTEND:20270109T113000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:4468ff1a2c493b4ddf007f05@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/i
  ntroduction-to-drop-spinning
@@ -466,7 +442,7 @@ BEGIN:VEVENT
 SUMMARY:Introduction to Textile Weaving
 DTSTART:20270109T090000
 DTEND:20270109T160000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:fd686042b3aac3469d720dbf@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/i
  ntroduction-to-textile-weaving
@@ -478,7 +454,7 @@ BEGIN:VEVENT
 SUMMARY:Artists Q&A Series
 DTSTART:20270110T140000
 DTEND:20270314T153000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:cbb59b2a1f3b0299e733529e@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/a
  rtists-q-a-series
@@ -491,7 +467,7 @@ BEGIN:VEVENT
 SUMMARY:Uphill Series
 DTSTART:20270110T080000
 DTEND:20270110T120000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:05028a9b76d22e5b29889c67@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/u
  phill-series-42b980af1ccd8d4a03c761b289bc75c9
@@ -503,7 +479,7 @@ BEGIN:VEVENT
 SUMMARY:The Nth Power
 DTSTART:20270113T193000
 DTEND:20270113T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:57befd72893dd6aa61cf7069@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/t
  he-nth-power
@@ -514,7 +490,7 @@ BEGIN:VEVENT
 SUMMARY:Atomic Habits for Mental Health
 DTSTART:20270114T100000
 DTEND:20270114T110000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:a7e0827900500a9f0b95a048@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/a
  tomic-habits-for-mental-health
@@ -526,7 +502,7 @@ BEGIN:VEVENT
 SUMMARY:The Dirty Dozen Brass Band
 DTSTART:20270114T193000
 DTEND:20270114T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:7aff08d51c00fb1cb64eb082@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/t
  he-dirty-dozen-brass-band
@@ -538,7 +514,7 @@ BEGIN:VEVENT
 SUMMARY:Adam Neely X Lau Noah
 DTSTART:20270115T193000
 DTEND:20270115T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:c7769511ec4379abaee18c40@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/a
  dam-neely-x-lau-noah
@@ -550,7 +526,7 @@ BEGIN:VEVENT
 SUMMARY:Baylie's Wish: Protecting the Lives of College Students
 DTSTART:20270116T100000
 DTEND:20270116T110000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:b55b801cc89322478da39896@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/b
  aylie-s-wish-protecting-the-lives-of-college-students
@@ -563,7 +539,7 @@ SUMMARY:FRESH MEAT! Headlined by Nick Youssef and hosted by Jordan Reynold
  s plus more!
 DTSTART:20270116T190000
 DTEND:20270116T220000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:f3b61ce4a44a76fdf856d0cd@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/f
  resh-meat!-headlined-by-nick-youssef-and-hosted-by-jordan-reynolds-plus-mo
@@ -576,7 +552,7 @@ BEGIN:VEVENT
 SUMMARY:Knit a Watch Cap Workshop
 DTSTART:20270116T100000
 DTEND:20270116T140000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:eeb0dd152775eed467f3aabd@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/k
  nit-a-watch-cap-workshop
@@ -588,7 +564,7 @@ BEGIN:VEVENT
 SUMMARY:April Varner
 DTSTART:20270117T193000
 DTEND:20270117T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:aa0b0e50b8a52743f376357d@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/a
  pril-varner
@@ -599,7 +575,7 @@ BEGIN:VEVENT
 SUMMARY:What's The History of Your House
 DTSTART:20270120T180000
 DTEND:20270120T193000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:0f2ef99c36eab70ea61be3f3@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/w
  hat-s-the-history-of-your-house-116fc466e51d6beb3153817c6e66d892
@@ -611,7 +587,7 @@ BEGIN:VEVENT
 SUMMARY:2027 Waterville Valley Freestyle Cup Presented by Stifel
 DTSTART:20270121T090000
 DTEND:20270123T150000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:fb6bea3faeb6dbde8c71b6f8@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/2
  027-waterville-valley-freestyle-cup-presented-by-stifel
@@ -623,7 +599,7 @@ BEGIN:VEVENT
 SUMMARY:2027 Waterville Valley Freestyle Cup Fireworks in Town Square
 DTSTART:20270122T193000
 DTEND:20270122T200000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:d3d9dc2cae23b5350822ac16@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/2
  027-waterville-valley-freestyle-cup-fireworks-in-town-square
@@ -635,7 +611,7 @@ BEGIN:VEVENT
 SUMMARY:2027 Waterville Valley Freestyle Cup Live Athlete Bib Draw
 DTSTART:20270122T190000
 DTEND:20270122T193000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:674555e6bd52c4cfefca61a2@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/2
  027-waterville-valley-freestyle-cup-live-athlete-bib-draw
@@ -647,7 +623,7 @@ BEGIN:VEVENT
 SUMMARY:2027 Waterville Valley Freestyle Cup U.S. Team Autograph Signings
 DTSTART:20270122T181500
 DTEND:20270122T185000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:e12099ec12a6b5ceb35cbd8c@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/2
  027-waterville-valley-freestyle-cup-u-s-team-autograph-signings
@@ -659,7 +635,7 @@ BEGIN:VEVENT
 SUMMARY:2027 Waterville Valley Freestyle Cup U.S. Team Introductions
 DTSTART:20270122T180000
 DTEND:20270122T181500
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:5a32b678af160c868b05147f@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/2
  027-waterville-valley-freestyle-cup-u-s-team-introductions
@@ -672,7 +648,7 @@ SUMMARY:Stand Up Comedy With comedian Maddy Smith\, Featuring Lil Sasquatc
  h
 DTSTART:20270122T190000
 DTEND:20270122T233000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:6662697c287a26fba4ed47c0@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/s
  tand-up-comedy-with-comedian-maddy-smith-featuring-lil-sasquatch
@@ -684,7 +660,7 @@ BEGIN:VEVENT
 SUMMARY:The Smithereens
 DTSTART:20270122T193000
 DTEND:20270122T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:17220a2e407bb3bd86841a8b@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/t
  he-smithereens
@@ -695,7 +671,7 @@ BEGIN:VEVENT
 SUMMARY:POP DIVAS and the Women Who Shaped Them
 DTSTART:20270123T193000
 DTEND:20270123T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:c108b5dd528bf35b4a72c554@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/p
  op-divas-and-the-women-who-shaped-them
@@ -707,7 +683,7 @@ BEGIN:VEVENT
 SUMMARY:Peppermint Twist Basket Workshop
 DTSTART:20270123T100000
 DTEND:20270123T150000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:99474714ba6b2daf7f37204a@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/p
  eppermint-twist-basket-workshop
@@ -719,7 +695,7 @@ BEGIN:VEVENT
 SUMMARY:CBCF Race2Cure Osteosarcoma
 DTSTART:20270124T073000
 DTEND:20270124T160000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:e7d686bdd58817c7038aad4f@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/c
  bcf-race2cure-osteosarcoma
@@ -731,7 +707,7 @@ BEGIN:VEVENT
 SUMMARY:GSCS Spring Season Starts January 24\, 2027
 DTSTART:20270124T153000
 DTEND:20270124T183000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:f6d3d3f911eb8545dc00f3f5@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/g
  scs-spring-season-starts-january-24-2027
@@ -743,7 +719,7 @@ BEGIN:VEVENT
 SUMMARY:Uphill Series
 DTSTART:20270124T080000
 DTEND:20270124T120000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:64cad4964a909be4a451852f@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/u
  phill-series-8596f02802a467dc3b38a7fae77622da
@@ -755,7 +731,7 @@ BEGIN:VEVENT
 SUMMARY:Dee Dee Bridgewater & Bill Charlap
 DTSTART:20270128T193000
 DTEND:20270128T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:9027f04f84288119bebdcd4f@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/d
  ee-dee-bridgewater-bill-charlap
@@ -767,7 +743,7 @@ BEGIN:VEVENT
 SUMMARY:Friday Family Fun Night
 DTSTART:20270129T170000
 DTEND:20270129T190000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:8505b7753afa4be34531e082@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/f
  riday-family-fun-night
@@ -779,7 +755,7 @@ BEGIN:VEVENT
 SUMMARY:Hamilton De Holanda
 DTSTART:20270129T193000
 DTEND:20270129T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:580a9458aa4db1486a451471@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/h
  amilton-de-holanda
@@ -791,7 +767,7 @@ BEGIN:VEVENT
 SUMMARY:Braided Mug Rug Workshop
 DTSTART:20270130T100000
 DTEND:20270130T140000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:8d8aad73e3f9babddfd6c285@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/b
  raided-mug-rug-workshop
@@ -804,7 +780,7 @@ SUMMARY:Stand Up Comedy with Comedian Matt Ruby Hosted by Lloyd "Legacy" S
  harp(2 shows)
 DTSTART:20270130T190000
 DTEND:20270130T233000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:2427ed92f5551262d25ae3ed@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/s
  tand-up-comedy-with-comedian-matt-ruby-hosted-by-lloyd-legacy-sharp-2-show
@@ -817,7 +793,7 @@ BEGIN:VEVENT
 SUMMARY:Telula
 DTSTART:20270130T193000
 DTEND:20270130T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:1d8d19b7e0857d02a89be338@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/t
  elula
@@ -828,7 +804,7 @@ BEGIN:VEVENT
 SUMMARY:Back To The Start: A Tribute to Coldplay
 DTSTART:20270131T193000
 DTEND:20270131T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:b83cb46accd5204788caee92@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/b
  ack-to-the-start-a-tribute-to-coldplay
@@ -840,7 +816,7 @@ BEGIN:VEVENT
 SUMMARY:Uphill Series
 DTSTART:20270131T080000
 DTEND:20270131T120000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:80b857a6ef8f46a719a183f9@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/u
  phill-series-4282e05f41686a8c7df160fbcb033d24
@@ -852,7 +828,7 @@ BEGIN:VEVENT
 SUMMARY:Memoir Writing Workshop
 DTSTART:20270202T100000
 DTEND:20270224T120000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:f18f1f2cb50e374bc47236df@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/m
  emoir-writing-workshop
@@ -864,7 +840,7 @@ BEGIN:VEVENT
 SUMMARY:Backyard Winter Bird Survey Webinar
 DTSTART:20270203T183000
 DTEND:20270203T193000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:5e11879e5cb7ec22ce3b14bf@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/b
  ackyard-winter-bird-survey-webinar-56955f27dcd01daac096c443373bfdd6
@@ -876,7 +852,7 @@ BEGIN:VEVENT
 SUMMARY:Don Was and the Pan-Detroit Ensemble
 DTSTART:20270203T193000
 DTEND:20270203T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:242e128e601c5da13ef098a6@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/d
  on-was-and-the-pan-detroit-ensemble
@@ -888,7 +864,7 @@ BEGIN:VEVENT
 SUMMARY:Plymouth Square Dance
 DTSTART:20270204T193000
 DTEND:20270204T220000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:b512691ccb748fe7b6bbcdda@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/p
  lymouth-square-dance-44c83139196f9a7613d84835643eeb92
@@ -900,7 +876,7 @@ BEGIN:VEVENT
 SUMMARY:Melissa Aldana
 DTSTART:20270205T193000
 DTEND:20270205T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:040f84d2b378c294b7819a90@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/m
  elissa-aldana
@@ -912,7 +888,7 @@ SUMMARY:Fresh Meat! Headlined by Michael Good and Hosted by Abby Evans + 8
   more
 DTSTART:20270206T190000
 DTEND:20270206T220000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:63913194d2e909e254e6cde9@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/f
  resh-meat!-headlined-by-michael-good-and-hosted-by-abby-evans-8-more
@@ -924,7 +900,7 @@ BEGIN:VEVENT
 SUMMARY:Introduction to Drop Spinning
 DTSTART:20270206T100000
 DTEND:20270206T113000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:629e8bca0bc45d52ae1dd0af@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/i
  ntroduction-to-drop-spinning-fa3fe29b9792fd10d1a47dce54f6128d
@@ -936,7 +912,7 @@ BEGIN:VEVENT
 SUMMARY:NCO Free Family Concert
 DTSTART:20270206T150000
 DTEND:20270206T160000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:d3685bd3236f99f932f4ed8c@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/n
  co-free-family-concert
@@ -948,7 +924,7 @@ BEGIN:VEVENT
 SUMMARY:One Drop Redemption
 DTSTART:20270206T190000
 DTEND:20270206T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:811668dc800a4e1181351cae@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/o
  ne-drop-redemption
@@ -960,7 +936,7 @@ BEGIN:VEVENT
 SUMMARY:Lisa Fischer and Grand Baton
 DTSTART:20270207T193000
 DTEND:20270207T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:da3c5b17de074c3d4042fbf9@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/l
  isa-fischer-and-grand-baton
@@ -972,7 +948,7 @@ BEGIN:VEVENT
 SUMMARY:Uphill Series
 DTSTART:20270207T080000
 DTEND:20270207T120000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:0685be0895cf7d82af8e5597@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/u
  phill-series-c06bc1a041134a6b1c3c0d196d375947
@@ -984,7 +960,7 @@ BEGIN:VEVENT
 SUMMARY:Gabe Dixon
 DTSTART:20270210T193000
 DTEND:20270210T210000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:c4a2b0b64074397a6e48bd3c@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/g
  abe-dixon
@@ -995,7 +971,7 @@ BEGIN:VEVENT
 SUMMARY:Chris Bergson with Bernard Purdie & Dave Keyes
 DTSTART:20270211T193000
 DTEND:20270211T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:4c25857d1b8cfaee0fd12a3a@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/c
  hris-bergson-with-bernard-purdie-dave-keyes
@@ -1007,7 +983,7 @@ BEGIN:VEVENT
 SUMMARY:Battle of The B3s
 DTSTART:20270212T193000
 DTEND:20270212T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:9d6d3bba596766c22c97bd11@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/b
  attle-of-the-b3s-36d430a8ede37351eb696f9cef3e3733
@@ -1019,7 +995,7 @@ BEGIN:VEVENT
 SUMMARY:Backyard Winter Bird Survey
 DTSTART:20270213T000000
 DTEND:20270214T235900
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:862d57598fafd78721ef4aec@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/b
  ackyard-winter-bird-survey-de1d0258f5687eb1cfd0456d9b51b0dd
@@ -1031,7 +1007,7 @@ BEGIN:VEVENT
 SUMMARY:Fox and Geese Mitten Workshop
 DTSTART:20270213T100000
 DTEND:20270213T140000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:ccd8fb028b46176cc491ddc8@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/f
  ox-and-geese-mitten-workshop
@@ -1043,7 +1019,7 @@ BEGIN:VEVENT
 SUMMARY:Julius Rodriguez
 DTSTART:20270213T193000
 DTEND:20270213T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:0acc4f714872e1555ee1e0b2@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/j
  ulius-rodriguez
@@ -1054,7 +1030,7 @@ BEGIN:VEVENT
 SUMMARY:Elizabeth Bougerol
 DTSTART:20270214T193000
 DTEND:20270214T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:d34894941a2f4d42083fb8b6@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/e
  lizabeth-bougerol
@@ -1066,7 +1042,7 @@ BEGIN:VEVENT
 SUMMARY:Edmar Castaneda
 DTSTART:20270217T193000
 DTEND:20270217T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:c0b58a8ff93108b599d1e7c1@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/e
  dmar-castaneda
@@ -1077,7 +1053,7 @@ BEGIN:VEVENT
 SUMMARY:Altan
 DTSTART:20270218T193000
 DTEND:20270218T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:9043b1e22de2ccafbdcc7833@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/a
  ltan
@@ -1088,7 +1064,7 @@ BEGIN:VEVENT
 SUMMARY:Tales From The Spice Rack
 DTSTART:20270218T180000
 DTEND:20270218T193000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:d550bcc777dca7861ece0e2c@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/t
  ales-from-the-spice-rack
@@ -1100,7 +1076,7 @@ BEGIN:VEVENT
 SUMMARY:Amani Burnham
 DTSTART:20270219T193000
 DTEND:20270219T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:e748d961492cad0cad9a072b@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/a
  mani-burnham
@@ -1111,7 +1087,7 @@ BEGIN:VEVENT
 SUMMARY:President's Week Cranapalooza
 DTSTART:20270220T160000
 DTEND:20270220T190000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:8ece4819a0df69ebb36e1614@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/p
  resident-s-week-cranapalooza
@@ -1123,7 +1099,7 @@ BEGIN:VEVENT
 SUMMARY:Stand up Comedian With Raanan Hershberg at The Moka Pot
 DTSTART:20270220T190000
 DTEND:20270220T200000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:5d2d22747f35be4687451d65@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/s
  tand-up-comedian-with-raanan-hershberg-at-the-moka-pot
@@ -1135,7 +1111,7 @@ BEGIN:VEVENT
 SUMMARY:Vapors of Morphine
 DTSTART:20270220T193000
 DTEND:20270220T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:94bf1cae5d3e33e9a5db88ff@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/v
  apors-of-morphine
@@ -1147,7 +1123,7 @@ BEGIN:VEVENT
 SUMMARY:Uphill Series
 DTSTART:20270221T080000
 DTEND:20270221T120000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:89e7c0ac4d4d71bc38451fc3@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/u
  phill-series-2c5e6f53733150c6fe147fa0a8151af3
@@ -1159,7 +1135,7 @@ BEGIN:VEVENT
 SUMMARY:CJ Chenier & the Red Hot Louisiana Band
 DTSTART:20270224T193000
 DTEND:20270224T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:729df1816fcde173dc3b260b@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/c
  j-chenier-the-red-hot-louisiana-band
@@ -1171,7 +1147,7 @@ BEGIN:VEVENT
 SUMMARY:LowDown Brass Band
 DTSTART:20270225T193000
 DTEND:20270225T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:9f9cb0b3acedb6d028c98cd9@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/l
  owdown-brass-band-9cf53ba0a386d794cc4f360ffc6a2c64
@@ -1183,7 +1159,7 @@ BEGIN:VEVENT
 SUMMARY:Treasure Inland with Powerhouse Theatre
 DTSTART:20270225T100000
 DTEND:20270225T120000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:4a351616b276551cd4ede47b@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/t
  reasure-inland-with-powerhouse-theatre
@@ -1195,7 +1171,7 @@ BEGIN:VEVENT
 SUMMARY:Fleetwood Macked
 DTSTART:20270226T190000
 DTEND:20270226T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:02c6162fcf4adc760828a495@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/f
  leetwood-macked
@@ -1206,7 +1182,7 @@ BEGIN:VEVENT
 SUMMARY:Talib Kweli 2/26
 DTSTART:20270226T193000
 DTEND:20270226T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:ec9a3a70a6c3acb9379cc182@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/t
  alib-kweli-2-26
@@ -1217,7 +1193,7 @@ BEGIN:VEVENT
 SUMMARY:Talib Kweli 2/27
 DTSTART:20270227T193000
 DTEND:20270227T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:c9b5c0bdad3f433975e9e6c9@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/t
  alib-kweli-2-27
@@ -1228,7 +1204,7 @@ BEGIN:VEVENT
 SUMMARY:Michael Mayo
 DTSTART:20270228T193000
 DTEND:20270228T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:0e4078506b6932ea07db982c@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/m
  ichael-mayo
@@ -1239,7 +1215,7 @@ BEGIN:VEVENT
 SUMMARY:Uphill Series
 DTSTART:20270228T080000
 DTEND:20270228T120000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:3418833e8a4d709ebf698efc@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/u
  phill-series-0a0ad17fc1a45c0c4c9e52c89d1f88f4
@@ -1251,7 +1227,7 @@ BEGIN:VEVENT
 SUMMARY:Plymouth Square Dance
 DTSTART:20270304T193000
 DTEND:20270304T220000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:634d31cd1d4db9152b1a2fbb@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/p
  lymouth-square-dance-f533f8b7b6051fe93c465ce6e4c860fd
@@ -1263,7 +1239,7 @@ BEGIN:VEVENT
 SUMMARY:Arctic Lights Tubing®: Beach Bash
 DTSTART:20270305T170000
 DTEND:20270305T210000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:20bd0eb21bd2c0051dce0b14@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/a
  rctic-lights-tubing®-beach-bash
@@ -1275,7 +1251,7 @@ BEGIN:VEVENT
 SUMMARY:18th-Century Quill Writing Workshop
 DTSTART:20270306T100000
 DTEND:20270306T113000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:bc482dfd01f498b8ce271a8c@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/1
  8th-century-quill-writing-workshop
@@ -1287,7 +1263,7 @@ BEGIN:VEVENT
 SUMMARY:Introduction to Rag Rug Weaving
 DTSTART:20270306T090000
 DTEND:20270306T160000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:5efe056b4f17352400536f7e@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/i
  ntroduction-to-rag-rug-weaving
@@ -1299,7 +1275,7 @@ BEGIN:VEVENT
 SUMMARY:Ski for Sunshine
 DTSTART:20270306T160000
 DTEND:20270306T200000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:3bad568eea19bc7d38b301e3@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/s
  ki-for-sunshine
@@ -1310,7 +1286,7 @@ BEGIN:VEVENT
 SUMMARY:Uphill Series
 DTSTART:20270307T080000
 DTEND:20270307T120000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:5d3dccf571482710b9f26d62@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/u
  phill-series-6d0746d3fe9c6a22aa2ea2e056c1324b
@@ -1322,7 +1298,7 @@ BEGIN:VEVENT
 SUMMARY:Christian McBride and Ursa Major
 DTSTART:20270312T193000
 DTEND:20270312T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:4d74e86e599d98b3a22ad997@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/c
  hristian-mcbride-and-ursa-major
@@ -1335,7 +1311,7 @@ SUMMARY:Spirit to Spirit\, an Evening with Intuitive Medium Jessica Mosele
  y
 DTSTART:20270312T180000
 DTEND:20270313T200000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:49d6aca5b5e883ff9245221a@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/s
  pirit-to-spirit-an-evening-with-intuitive-medium-jessica-moseley
@@ -1347,7 +1323,7 @@ BEGIN:VEVENT
 SUMMARY:Christian McBride and Ursa Major
 DTSTART:20270313T193000
 DTEND:20270313T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:b0d88d1082e4e7a2745f2a2e@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/c
  hristian-mcbride-and-ursa-major-d0f1f44c87b142be5abb11f9d9c26909
@@ -1359,7 +1335,7 @@ BEGIN:VEVENT
 SUMMARY:NCO Winter Concert - Tchaikovsky and Incantations
 DTSTART:20270313T190000
 DTEND:20270313T200000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:2238e0f6bce8bb5b52e7efee@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/n
  co-winter-concert-tchaikovsky-and-incantations
@@ -1372,7 +1348,7 @@ BEGIN:VEVENT
 SUMMARY:NEW ENGLAND COLONIAL TRADE FAIR
 DTSTART:20270313T090000
 DTEND:20270313T170000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:d0352e14487db125817d094a@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/n
  ew-england-colonial-trade-fair-05914a176f229358981a99f31a42729f
@@ -1384,7 +1360,7 @@ BEGIN:VEVENT
 SUMMARY:Schneider Cup Meister Cup Race
 DTSTART:20270313T080000
 DTEND:20270313T160000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:c51da907584d368ff9dd6833@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/s
  chneider-cup-meister-cup-race
@@ -1396,7 +1372,7 @@ BEGIN:VEVENT
 SUMMARY:NCO Winter Concert - Tchaikovsky and Incantations
 DTSTART:20270314T150000
 DTEND:20270314T160000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:9f4b56e284c9b3ca112635ce@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/n
  co-winter-concert-tchaikovsky-and-incantations-891c01ce9445d4d47aa23412d68
@@ -1410,7 +1386,7 @@ BEGIN:VEVENT
 SUMMARY:NEW ENGLAND COLONIAL TRADE FAIR
 DTSTART:20270314T090000
 DTEND:20270314T140000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:baae32cdbf770edd64482dbf@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/n
  ew-england-colonial-trade-fair-112d89b29a68391447e459d3db955c57
@@ -1422,7 +1398,7 @@ BEGIN:VEVENT
 SUMMARY:Uphill Series
 DTSTART:20270314T080000
 DTEND:20270314T120000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:5769c43c42edaa4cfe01af4c@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/u
  phill-series-a2875cac23a18788ecacb717133ffe28
@@ -1434,7 +1410,7 @@ BEGIN:VEVENT
 SUMMARY:Uphill Series
 DTSTART:20270321T080000
 DTEND:20270321T120000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:fcefb33bfb1d7837dcdb3e63@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/u
  phill-series-675d007897c78e4672547b0dba2c625b
@@ -1447,7 +1423,7 @@ SUMMARY:Stand up Comedy with Comedian Jessie "Jetski" Johnson ft. Duke Duq
  uette
 DTSTART:20270326T190000
 DTEND:20270326T233000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:88a450deac6909c1f252b86b@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/s
  tand-up-comedy-with-comedian-jessie-jetski-johnson-ft-duke-duquette
@@ -1459,7 +1435,7 @@ BEGIN:VEVENT
 SUMMARY:Spring Splash
 DTSTART:20270327T120000
 DTEND:20270327T140000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:93a7b9b52a64008c6860f188@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/s
  pring-splash
@@ -1470,7 +1446,7 @@ BEGIN:VEVENT
 SUMMARY:Plymouth Square Dance
 DTSTART:20270401T193000
 DTEND:20270401T220000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:af33d39d3d572008e438e07e@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/p
  lymouth-square-dance-c671e4bb5ad9b8ee80018391c56136c1
@@ -1482,7 +1458,7 @@ BEGIN:VEVENT
 SUMMARY:The Record Company
 DTSTART:20270402T193000
 DTEND:20270402T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:72890830b46805a30dd2eac6@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/t
  he-record-company
@@ -1494,7 +1470,7 @@ BEGIN:VEVENT
 SUMMARY:Tommy Castro and the Painkillers
 DTSTART:20270408T193000
 DTEND:20270408T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:b1a06b840996930b15a3a8cf@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/t
  ommy-castro-and-the-painkillers
@@ -1507,7 +1483,7 @@ SUMMARY:Stand Up Comedy with Comedian Anthony Devito featuring Casey Crawf
  ord
 DTSTART:20270417T190000
 DTEND:20270417T233000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:a38cbacdecac46d033782fae@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/s
  tand-up-comedy-with-comedian-anthony-devito-featuring-casey-crawford
@@ -1519,7 +1495,7 @@ BEGIN:VEVENT
 SUMMARY:KT Tunstall
 DTSTART:20270509T193000
 DTEND:20270509T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:e4f5345fd12984061f5349fe@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/k
  t-tunstall
@@ -1530,7 +1506,7 @@ BEGIN:VEVENT
 SUMMARY:Miko Marks
 DTSTART:20270516T193000
 DTEND:20270516T203000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:772ca2d210b55885a4fe938c@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/m
  iko-marks
@@ -1541,7 +1517,7 @@ BEGIN:VEVENT
 SUMMARY:NCO Spring Concert - Mendelssohn and Motorcycles
 DTSTART:20270522T190000
 DTEND:20270522T200000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:38d208fe6a2a5d29bb2274f5@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/n
  co-spring-concert-mendelssohn-and-motorcycles
@@ -1554,7 +1530,7 @@ BEGIN:VEVENT
 SUMMARY:NCO Spring Concert - Mendelssohn and Motorcycles
 DTSTART:20270523T150000
 DTEND:20270523T160000
-DTSTAMP:20261223T172519Z
+DTSTAMP:20261224T171857Z
 UID:0dec5f0b6a347d37a908ba89@visitnh-calendar
 DESCRIPTION:Source: https://www.visitnh.gov/things-to-do/events-calendar/n
  co-spring-concert-mendelssohn-and-motorcycles-d9123aef38ddcdb742bf44a2a017
